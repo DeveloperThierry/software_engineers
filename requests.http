@@ -1,0 +1,26 @@
+### GET request to example server
+GET http://localhost:8080
+
+### GET Engineers
+GET http://localhost:8080/api/v1/software-engineers
+
+### POST Engineer
+POST http://localhost:8080/api/v1/software-engineers
+Content-Type: application/json
+
+{
+    "name":"gallian",
+    "techStack":"python"
+}
+
+### GET Engineer 1
+GET http://localhost:8080/api/v1/software-engineers/1
+
+
+### PATCH Engineer 1
+PATCH http://localhost:8080/api/v1/software-engineers/1
+Content-Type: application/json
+
+{
+    "name":"Jaime"
+}
